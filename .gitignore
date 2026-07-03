@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env
+.env.local
+.vercel/
+dev-server.log
+dev-server.err
+work/dev-server.log
+work/dev-server.err
+work/smoke-mobile.png
